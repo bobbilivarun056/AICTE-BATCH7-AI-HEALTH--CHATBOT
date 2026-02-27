@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Workout & Diet Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Personalized Workout & Diet Planner with AI</h1>
+        <form action="/generate" method="post">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="number" name="age" placeholder="Your Age" required>
+
+            <select name="goal">
+                <option value="weight_loss">Weight Loss</option>
+                <option value="muscle_gain">Muscle Gain</option>
+            </select>
+
+            <select name="level">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+            </select>
+
+            <select name="culture">
+                <option value="indian">Indian Diet</option>
+                <option value="western">Western Diet</option>
+            </select>
+
+            <select name="budget">
+                <option value="low">Low Budget</option>
+                <option value="medium">Medium Budget</option>
+            </select>
+
+            <select name="equipment">
+                <option value="home">Home (No Equipment)</option>
+                <option value="gym">Gym Access</option>
+            </select>
+
+            <button type="submit">Generate Plan</button>
+        </form>
+    </div>
+</body>
+</html>
